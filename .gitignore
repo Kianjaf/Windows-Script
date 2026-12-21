@@ -1,0 +1,11 @@
+# Output files
+report.txt
+
+# Secrets / credentials
+.env
+*.key
+*.token
+
+# Temp files
+*.tmp
+*.log
