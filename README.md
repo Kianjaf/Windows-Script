@@ -1,8 +1,8 @@
  ## Windows-Script
 A PowerShell script that checks Windows security settings and reports what should be changed
-# What does it do?
+## What does it do?
 It reads several windows settings regarding security and then compares them to what should be changed 
-# The result is written in a report.txt file
+ The result is written in a report.txt file
 
 
  ## Requirements (script)
