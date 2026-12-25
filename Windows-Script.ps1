@@ -1,14 +1,54 @@
 #Windows-Script checks the current windows settings in relation to what might have to be changed for proper security windows
 
+param (
+    [switch]$Help,
+    [switch]$Version
+
+
+)
+
+if ($Help)
+{
+    "Windows-Script - Creates a report regarding Windows security settings"
+    "The script scans the current windows settings and afterwards creates the report.txt file"
+    "In the report.txt file the user will be able to see which settings might need to be changed to optimize security"
+    "Usage:"
+    ".\Windows-Script.ps1          Runs the script"
+    ".\Windows-Script.ps1 -Help    Shows the help output"
+    ".\Windows-Script.ps1 -Version Shows the current version"
+
+    exit 0
+}
+
+if ($Version)
+{
+    "Windows-Script v1.0"
+    exit 0
+}
+
 #This report file contains the output of the script 
 $report = "report.txt"
 "---Windows-Script Security-check---" | Out-File $report
+
+
+
 
 #----How the script works------#
 #Each number represents a check of a settings current state throught the IF conditional statement
 #Depending on the current state, the output is going to differ
 #The variables hold the information of the current state while the commands imports information about the current state
 #------------------------------#
+
+
+
+
+
+
+
+
+
+
+
 
 #1 Check Firewall 
 $firewall = Get-NetFireWallProfile
